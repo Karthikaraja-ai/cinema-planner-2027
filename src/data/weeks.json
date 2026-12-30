@@ -1,0 +1,2599 @@
+[
+  {
+    "monthIndex": 1,
+    "monthName": "January",
+    "header": "Week 53 28 Dec → 3 Jan",
+    "days": [
+      {
+        "day": 28,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Be kind to yourself in the edit."
+      },
+      {
+        "day": 29,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Today: one brave thing."
+      },
+      {
+        "day": 30,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Energy flows where focus goes."
+      },
+      {
+        "day": 31,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Plant seeds. Be patient. Watch them bloom."
+      },
+      {
+        "day": 1,
+        "dow": "Fri",
+        "holiday": "New Year",
+        "quote": "Small steps still move the story forward."
+      },
+      {
+        "day": 2,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Today's scene doesn't need to be perfect. Just shoot it."
+      },
+      {
+        "day": 3,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "You are the hero of this script — act like it."
+      }
+    ]
+  },
+  {
+    "monthIndex": 1,
+    "monthName": "January",
+    "header": "Week 01 4 Jan → 10 Jan",
+    "days": [
+      {
+        "day": 4,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Discipline is the plot twist nobody expects."
+      },
+      {
+        "day": 5,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "சிறு துளி பெரு வெள்ளம் · small drops make a flood"
+      },
+      {
+        "day": 6,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "One page a day writes a whole book."
+      },
+      {
+        "day": 7,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Be the main character, not a background extra."
+      },
+      {
+        "day": 8,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Done is better than perfect."
+      },
+      {
+        "day": 9,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Your future self is watching. Make them proud."
+      },
+      {
+        "day": 10,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Rest is part of the production schedule."
+      }
+    ]
+  },
+  {
+    "monthIndex": 1,
+    "monthName": "January",
+    "header": "Week 02 11 Jan → 17 Jan",
+    "days": [
+      {
+        "day": 11,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Tiny wins are still wins."
+      },
+      {
+        "day": 12,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Drink water. Chase dreams. Repeat."
+      },
+      {
+        "day": 13,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Every expert was once a beginner on set."
+      },
+      {
+        "day": 14,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "முயற்சி திருவினையாக்கும் · effort brings fortune"
+      },
+      {
+        "day": 15,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Make today worth a re-watch."
+      },
+      {
+        "day": 16,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Courage is just fear that kept walking."
+      },
+      {
+        "day": 17,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Your pace is fine. Keep going."
+      }
+    ]
+  },
+  {
+    "monthIndex": 1,
+    "monthName": "January",
+    "header": "Week 03 18 Jan → 24 Jan",
+    "days": [
+      {
+        "day": 18,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Cut the scenes that don't serve your story."
+      },
+      {
+        "day": 19,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Hard days make the best comeback scenes."
+      },
+      {
+        "day": 20,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Show up — the camera's rolling."
+      },
+      {
+        "day": 21,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Comparison steals your screen time."
+      },
+      {
+        "day": 22,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Big dreams, small to-do lists."
+      },
+      {
+        "day": 23,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "கற்றது கைமண் அளவு, கல்லாதது உலகளவு · learnt: a handful · still to learn: the world"
+      },
+      {
+        "day": 24,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Make it simple. Make it happen."
+      }
+    ]
+  },
+  {
+    "monthIndex": 1,
+    "monthName": "January",
+    "header": "Week 04 25 Jan → 31 Jan",
+    "days": [
+      {
+        "day": 25,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Consistency is the real superpower."
+      },
+      {
+        "day": 26,
+        "dow": "Tue",
+        "holiday": "Republic Day",
+        "quote": "Mistakes are just bloopers. Keep rolling."
+      },
+      {
+        "day": 27,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Be kind to yourself in the edit."
+      },
+      {
+        "day": 28,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Today: one brave thing."
+      },
+      {
+        "day": 29,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Energy flows where focus goes."
+      },
+      {
+        "day": 30,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Plant seeds. Be patient. Watch them bloom."
+      },
+      {
+        "day": 31,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Write goals in pen, plans in pencil."
+      }
+    ]
+  },
+  {
+    "monthIndex": 2,
+    "monthName": "February",
+    "header": "Week 05 1 Feb → 7 Feb",
+    "days": [
+      {
+        "day": 1,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "எண்ணம் போல் வாழ்வு · life follows your thoughts"
+      },
+      {
+        "day": 2,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Slow progress is still progress."
+      },
+      {
+        "day": 3,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Protect your peace like it's the final reel."
+      },
+      {
+        "day": 4,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "The comeback is always stronger than the setback."
+      },
+      {
+        "day": 5,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Wake up, show up, glow up."
+      },
+      {
+        "day": 6,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Learn something today no one can take away."
+      },
+      {
+        "day": 7,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Do it for the you who dreamed it."
+      }
+    ]
+  },
+  {
+    "monthIndex": 2,
+    "monthName": "February",
+    "header": "Week 06 8 Feb → 14 Feb",
+    "days": [
+      {
+        "day": 8,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Less scrolling, more strolling."
+      },
+      {
+        "day": 9,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Your habits are directing your future."
+      },
+      {
+        "day": 10,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "காலம் பொன் போன்றது · time is gold"
+      },
+      {
+        "day": 11,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Silence the noise. Hear your own story."
+      },
+      {
+        "day": 12,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Every sunrise is a new take."
+      },
+      {
+        "day": 13,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Win the morning, win the day."
+      },
+      {
+        "day": 14,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Kindness never goes out of frame."
+      }
+    ]
+  },
+  {
+    "monthIndex": 2,
+    "monthName": "February",
+    "header": "Week 07 15 Feb → 21 Feb",
+    "days": [
+      {
+        "day": 15,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Celebrate how far you've come."
+      },
+      {
+        "day": 16,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Do the hard thing first."
+      },
+      {
+        "day": 17,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Your only competition is yesterday's you."
+      },
+      {
+        "day": 18,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Dreams don't work unless you do."
+      },
+      {
+        "day": 19,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "ஒற்றுமையே பலம் · unity is strength"
+      },
+      {
+        "day": 20,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Breathe in courage, breathe out doubt."
+      },
+      {
+        "day": 21,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Keep your heart soft and your goals sharp."
+      }
+    ]
+  },
+  {
+    "monthIndex": 2,
+    "monthName": "February",
+    "header": "Week 08 22 Feb → 28 Feb",
+    "days": [
+      {
+        "day": 22,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Nothing changes if nothing changes."
+      },
+      {
+        "day": 23,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Make room for joy in the schedule."
+      },
+      {
+        "day": 24,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Effort today, applause tomorrow."
+      },
+      {
+        "day": 25,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Turn 'someday' into 'day one'."
+      },
+      {
+        "day": 26,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Small habits, blockbuster results."
+      },
+      {
+        "day": 27,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "You are allowed to take up space."
+      },
+      {
+        "day": 28,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "தன் கையே தனக்கு உதவி · your own hands are your best help"
+      }
+    ]
+  },
+  {
+    "monthIndex": 3,
+    "monthName": "March",
+    "header": "Week 09 1 Mar → 7 Mar",
+    "days": [
+      {
+        "day": 1,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Stay curious. Stay hungry."
+      },
+      {
+        "day": 2,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "A clear desk, a clear mind."
+      },
+      {
+        "day": 3,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Be patient — great sequels take time."
+      },
+      {
+        "day": 4,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "You are stronger than your excuses."
+      },
+      {
+        "day": 5,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Trust the process, love the progress."
+      },
+      {
+        "day": 6,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Laugh loudly. Work quietly."
+      },
+      {
+        "day": 7,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Today's effort is tomorrow's highlight reel."
+      }
+    ]
+  },
+  {
+    "monthIndex": 3,
+    "monthName": "March",
+    "header": "Week 10 8 Mar → 14 Mar",
+    "days": [
+      {
+        "day": 8,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Choose progress over perfection."
+      },
+      {
+        "day": 9,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "அளவுக்கு மிஞ்சினால் அமிர்்தமும் நஞ்சு · too much of even nectar is poison"
+      },
+      {
+        "day": 10,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Say no to good so you can say yes to great."
+      },
+      {
+        "day": 11,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Magic is shot outside the comfort zone."
+      },
+      {
+        "day": 12,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Your vibe sets the scene."
+      },
+      {
+        "day": 13,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Fall seven times, rise eight."
+      },
+      {
+        "day": 14,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Dream it. Plan it. Do it."
+      }
+    ]
+  },
+  {
+    "monthIndex": 3,
+    "monthName": "March",
+    "header": "Week 11 15 Mar → 21 Mar",
+    "days": [
+      {
+        "day": 15,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Your time is now — not later."
+      },
+      {
+        "day": 16,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Practise like no one's watching."
+      },
+      {
+        "day": 17,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Make your own sunshine."
+      },
+      {
+        "day": 18,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "நோயற்ற வாழ்வே குறைவற்ற செல்வம் · good health is the greatest wealth"
+      },
+      {
+        "day": 19,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Note to self: you are doing great."
+      },
+      {
+        "day": 20,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Habits are votes for who you want to be."
+      },
+      {
+        "day": 21,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Let your work do the talking."
+      }
+    ]
+  },
+  {
+    "monthIndex": 3,
+    "monthName": "March",
+    "header": "Week 12 22 Mar → 28 Mar",
+    "days": [
+      {
+        "day": 22,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Be a little better than yesterday."
+      },
+      {
+        "day": 23,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Clear goals, calm mind, full heart."
+      },
+      {
+        "day": 24,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "The script changes; the hero adapts."
+      },
+      {
+        "day": 25,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Hustle softly, rest deeply."
+      },
+      {
+        "day": 26,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Read more, worry less."
+      },
+      {
+        "day": 27,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "பொறுமை கடலினும் பெரிிது · patience is bigger than the ocean"
+      },
+      {
+        "day": 28,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Fuel your body like a star athlete."
+      }
+    ]
+  },
+  {
+    "monthIndex": 3,
+    "monthName": "March",
+    "header": "Week 13 29 Mar → 4 Apr",
+    "days": [
+      {
+        "day": 29,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Make memories, not excuses."
+      },
+      {
+        "day": 30,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "One focused hour beats a distracted day."
+      },
+      {
+        "day": 31,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Be proud of the quiet effort."
+      },
+      {
+        "day": 1,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "One decision away from a brand-new scene."
+      },
+      {
+        "day": 2,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Let go of what you can't edit."
+      },
+      {
+        "day": 3,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Show the world your director's cut."
+      },
+      {
+        "day": 4,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Keep the promises you make to yourself."
+      }
+    ]
+  },
+  {
+    "monthIndex": 4,
+    "monthName": "April",
+    "header": "Week 14 5 Apr → 11 Apr",
+    "days": [
+      {
+        "day": 5,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "யாதும் ஊரே யாவரும் கேளிர்் · every town is home, everyone is family"
+      },
+      {
+        "day": 6,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Shine in your own frame."
+      },
+      {
+        "day": 7,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Big things have small beginnings."
+      },
+      {
+        "day": 8,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Stay humble, work hard, be kind."
+      },
+      {
+        "day": 9,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Enjoy the scene you're in."
+      },
+      {
+        "day": 10,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Tomorrow is a fresh reel."
+      },
+      {
+        "day": 11,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Small steps still move the story forward."
+      }
+    ]
+  },
+  {
+    "monthIndex": 4,
+    "monthName": "April",
+    "header": "Week 15 12 Apr → 18 Apr",
+    "days": [
+      {
+        "day": 12,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Today's scene doesn't need to be perfect. Just shoot it."
+      },
+      {
+        "day": 13,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "You are the hero of this script — act like it."
+      },
+      {
+        "day": 14,
+        "dow": "Wed",
+        "holiday": "Tamil New Year",
+        "quote": "ஆழம் அறியாமல் காலை விடாதே · know the depth before you step in"
+      },
+      {
+        "day": 15,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Start before you feel ready."
+      },
+      {
+        "day": 16,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "One page a day writes a whole book."
+      },
+      {
+        "day": 17,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Be the main character, not a background extra."
+      },
+      {
+        "day": 18,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Done is better than perfect."
+      }
+    ]
+  },
+  {
+    "monthIndex": 4,
+    "monthName": "April",
+    "header": "Week 16 19 Apr → 25 Apr",
+    "days": [
+      {
+        "day": 19,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Your future self is watching. Make them proud."
+      },
+      {
+        "day": 20,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Rest is part of the production schedule."
+      },
+      {
+        "day": 21,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Tiny wins are still wins."
+      },
+      {
+        "day": 22,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Drink water. Chase dreams. Repeat."
+      },
+      {
+        "day": 23,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "சிறு துளி பெரு வெள்ளம் · small drops make a flood"
+      },
+      {
+        "day": 24,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Focus on the next take, not the whole film."
+      },
+      {
+        "day": 25,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Make today worth a re-watch."
+      }
+    ]
+  },
+  {
+    "monthIndex": 4,
+    "monthName": "April",
+    "header": "Week 17 26 Apr → 2 May",
+    "days": [
+      {
+        "day": 26,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Courage is just fear that kept walking."
+      },
+      {
+        "day": 27,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Your pace is fine. Keep going."
+      },
+      {
+        "day": 28,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Cut the scenes that don't serve your story."
+      },
+      {
+        "day": 29,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Hard days make the best comeback scenes."
+      },
+      {
+        "day": 30,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Show up — the camera's rolling."
+      },
+      {
+        "day": 1,
+        "dow": "Sat",
+        "holiday": "May Day",
+        "quote": "Comparison steals your screen time."
+      },
+      {
+        "day": 2,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "முயற்சி திருவினையாக்கும் · effort brings fortune"
+      }
+    ]
+  },
+  {
+    "monthIndex": 5,
+    "monthName": "May",
+    "header": "Week 18 3 May → 9 May",
+    "days": [
+      {
+        "day": 3,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "You've survived 100% of your worst days."
+      },
+      {
+        "day": 4,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Make it simple. Make it happen."
+      },
+      {
+        "day": 5,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Consistency is the real superpower."
+      },
+      {
+        "day": 6,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Mistakes are just bloopers. Keep rolling."
+      },
+      {
+        "day": 7,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Be kind to yourself in the edit."
+      },
+      {
+        "day": 8,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Today: one brave thing."
+      },
+      {
+        "day": 9,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Energy flows where focus goes."
+      }
+    ]
+  },
+  {
+    "monthIndex": 5,
+    "monthName": "May",
+    "header": "Week 19 10 May → 16 May",
+    "days": [
+      {
+        "day": 10,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Plant seeds. Be patient. Watch them bloom."
+      },
+      {
+        "day": 11,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "கற்றது கைமண் அளவு, கல்லாதது உலகளவு · learnt: a handful · still to learn: the world"
+      },
+      {
+        "day": 12,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "You don't need a bigger stage, just a braver step."
+      },
+      {
+        "day": 13,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Slow progress is still progress."
+      },
+      {
+        "day": 14,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Protect your peace like it's the final reel."
+      },
+      {
+        "day": 15,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "The comeback is always stronger than the setback."
+      },
+      {
+        "day": 16,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Wake up, show up, glow up."
+      }
+    ]
+  },
+  {
+    "monthIndex": 5,
+    "monthName": "May",
+    "header": "Week 20 17 May → 23 May",
+    "days": [
+      {
+        "day": 17,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Learn something today no one can take away."
+      },
+      {
+        "day": 18,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Do it for the you who dreamed it."
+      },
+      {
+        "day": 19,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Less scrolling, more strolling."
+      },
+      {
+        "day": 20,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "எண்ணம் போல் வாழ்வு · life follows your thoughts"
+      },
+      {
+        "day": 21,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Be stubborn about goals, flexible about methods."
+      },
+      {
+        "day": 22,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Silence the noise. Hear your own story."
+      },
+      {
+        "day": 23,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Every sunrise is a new take."
+      }
+    ]
+  },
+  {
+    "monthIndex": 5,
+    "monthName": "May",
+    "header": "Week 21 24 May → 30 May",
+    "days": [
+      {
+        "day": 24,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Win the morning, win the day."
+      },
+      {
+        "day": 25,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Kindness never goes out of frame."
+      },
+      {
+        "day": 26,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Celebrate how far you've come."
+      },
+      {
+        "day": 27,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Do the hard thing first."
+      },
+      {
+        "day": 28,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Your only competition is yesterday's you."
+      },
+      {
+        "day": 29,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "காலம் பொன் போன்றது · time is gold"
+      },
+      {
+        "day": 30,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Be the reason someone smiles today."
+      }
+    ]
+  },
+  {
+    "monthIndex": 5,
+    "monthName": "May",
+    "header": "Week 22 31 May → 6 Jun",
+    "days": [
+      {
+        "day": 31,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Breathe in courage, breathe out doubt."
+      },
+      {
+        "day": 1,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Keep your heart soft and your goals sharp."
+      },
+      {
+        "day": 2,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Nothing changes if nothing changes."
+      },
+      {
+        "day": 3,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Make room for joy in the schedule."
+      },
+      {
+        "day": 4,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Effort today, applause tomorrow."
+      },
+      {
+        "day": 5,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Turn 'someday' into 'day one'."
+      },
+      {
+        "day": 6,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Small habits, blockbuster results."
+      }
+    ]
+  },
+  {
+    "monthIndex": 6,
+    "monthName": "June",
+    "header": "Week 23 7 Jun → 13 Jun",
+    "days": [
+      {
+        "day": 7,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "ஒற்றுமையே பலம் · unity is strength"
+      },
+      {
+        "day": 8,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Finish what you started."
+      },
+      {
+        "day": 9,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Stay curious. Stay hungry."
+      },
+      {
+        "day": 10,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "A clear desk, a clear mind."
+      },
+      {
+        "day": 11,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Be patient — great sequels take time."
+      },
+      {
+        "day": 12,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "You are stronger than your excuses."
+      },
+      {
+        "day": 13,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Trust the process, love the progress."
+      }
+    ]
+  },
+  {
+    "monthIndex": 6,
+    "monthName": "June",
+    "header": "Week 24 14 Jun → 20 Jun",
+    "days": [
+      {
+        "day": 14,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Laugh loudly. Work quietly."
+      },
+      {
+        "day": 15,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Today's effort is tomorrow's highlight reel."
+      },
+      {
+        "day": 16,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "தன் கையே தனக்கு உதவி · your own hands are your best help"
+      },
+      {
+        "day": 17,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Gratitude turns ordinary days into classics."
+      },
+      {
+        "day": 18,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Say no to good so you can say yes to great."
+      },
+      {
+        "day": 19,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Magic is shot outside the comfort zone."
+      },
+      {
+        "day": 20,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Your vibe sets the scene."
+      }
+    ]
+  },
+  {
+    "monthIndex": 6,
+    "monthName": "June",
+    "header": "Week 25 21 Jun → 27 Jun",
+    "days": [
+      {
+        "day": 21,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Fall seven times, rise eight."
+      },
+      {
+        "day": 22,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Dream it. Plan it. Do it."
+      },
+      {
+        "day": 23,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Your time is now — not later."
+      },
+      {
+        "day": 24,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Practise like no one's watching."
+      },
+      {
+        "day": 25,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "அளவுக்கு மிஞ்சினால் அமிர்்தமும் நஞ்சு · too much of even nectar is poison"
+      },
+      {
+        "day": 26,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "The best view comes after the hardest climb."
+      },
+      {
+        "day": 27,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Note to self: you are doing great."
+      }
+    ]
+  },
+  {
+    "monthIndex": 6,
+    "monthName": "June",
+    "header": "Week 26 28 Jun → 4 Jul",
+    "days": [
+      {
+        "day": 28,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Habits are votes for who you want to be."
+      },
+      {
+        "day": 29,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Let your work do the talking."
+      },
+      {
+        "day": 30,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Be a little better than yesterday."
+      },
+      {
+        "day": 1,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Clear goals, calm mind, full heart."
+      },
+      {
+        "day": 2,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "The script changes; the hero adapts."
+      },
+      {
+        "day": 3,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Hustle softly, rest deeply."
+      },
+      {
+        "day": 4,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "நோயற்ற வாழ்வே குறைவற்ற செல்வம் · good health is the greatest wealth"
+      }
+    ]
+  },
+  {
+    "monthIndex": 7,
+    "monthName": "July",
+    "header": "Week 27 5 Jul → 11 Jul",
+    "days": [
+      {
+        "day": 5,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Take the shot — you miss every one you skip."
+      },
+      {
+        "day": 6,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Fuel your body like a star athlete."
+      },
+      {
+        "day": 7,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Make memories, not excuses."
+      },
+      {
+        "day": 8,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "One focused hour beats a distracted day."
+      },
+      {
+        "day": 9,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Be proud of the quiet effort."
+      },
+      {
+        "day": 10,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "One decision away from a brand-new scene."
+      },
+      {
+        "day": 11,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Let go of what you can't edit."
+      }
+    ]
+  },
+  {
+    "monthIndex": 7,
+    "monthName": "July",
+    "header": "Week 28 12 Jul → 18 Jul",
+    "days": [
+      {
+        "day": 12,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Show the world your director's cut."
+      },
+      {
+        "day": 13,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "பொறுமை கடலினும் பெரிிது · patience is bigger than the ocean"
+      },
+      {
+        "day": 14,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Every 'no' moves you closer to a 'yes'."
+      },
+      {
+        "day": 15,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Shine in your own frame."
+      },
+      {
+        "day": 16,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Big things have small beginnings."
+      },
+      {
+        "day": 17,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Stay humble, work hard, be kind."
+      },
+      {
+        "day": 18,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Enjoy the scene you're in."
+      }
+    ]
+  },
+  {
+    "monthIndex": 7,
+    "monthName": "July",
+    "header": "Week 29 19 Jul → 25 Jul",
+    "days": [
+      {
+        "day": 19,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Tomorrow is a fresh reel."
+      },
+      {
+        "day": 20,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Small steps still move the story forward."
+      },
+      {
+        "day": 21,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Today's scene doesn't need to be perfect. Just shoot it."
+      },
+      {
+        "day": 22,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "யாதும் ஊரே யாவரும் கேளிர்் · every town is home, everyone is family"
+      },
+      {
+        "day": 23,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Discipline is the plot twist nobody expects."
+      },
+      {
+        "day": 24,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Start before you feel ready."
+      },
+      {
+        "day": 25,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "One page a day writes a whole book."
+      }
+    ]
+  },
+  {
+    "monthIndex": 7,
+    "monthName": "July",
+    "header": "Week 30 26 Jul → 1 Aug",
+    "days": [
+      {
+        "day": 26,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Be the main character, not a background extra."
+      },
+      {
+        "day": 27,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Done is better than perfect."
+      },
+      {
+        "day": 28,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Your future self is watching. Make them proud."
+      },
+      {
+        "day": 29,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Rest is part of the production schedule."
+      },
+      {
+        "day": 30,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Tiny wins are still wins."
+      },
+      {
+        "day": 31,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "ஆழம் அறியாமல் காலை விடாதே · know the depth before you step in"
+      },
+      {
+        "day": 1,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Every expert was once a beginner on set."
+      }
+    ]
+  },
+  {
+    "monthIndex": 8,
+    "monthName": "August",
+    "header": "Week 31 2 Aug → 8 Aug",
+    "days": [
+      {
+        "day": 2,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Focus on the next take, not the whole film."
+      },
+      {
+        "day": 3,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Make today worth a re-watch."
+      },
+      {
+        "day": 4,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Courage is just fear that kept walking."
+      },
+      {
+        "day": 5,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Your pace is fine. Keep going."
+      },
+      {
+        "day": 6,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Cut the scenes that don't serve your story."
+      },
+      {
+        "day": 7,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Hard days make the best comeback scenes."
+      },
+      {
+        "day": 8,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Show up — the camera's rolling."
+      }
+    ]
+  },
+  {
+    "monthIndex": 8,
+    "monthName": "August",
+    "header": "Week 32 9 Aug → 15 Aug",
+    "days": [
+      {
+        "day": 9,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "சிறு துளி பெரு வெள்ளம் · small drops make a flood"
+      },
+      {
+        "day": 10,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Big dreams, small to-do lists."
+      },
+      {
+        "day": 11,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "You've survived 100% of your worst days."
+      },
+      {
+        "day": 12,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Make it simple. Make it happen."
+      },
+      {
+        "day": 13,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Consistency is the real superpower."
+      },
+      {
+        "day": 14,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Mistakes are just bloopers. Keep rolling."
+      },
+      {
+        "day": 15,
+        "dow": "Sun",
+        "holiday": "Independence Day",
+        "quote": "Be kind to yourself in the edit."
+      }
+    ]
+  },
+  {
+    "monthIndex": 8,
+    "monthName": "August",
+    "header": "Week 33 16 Aug → 22 Aug",
+    "days": [
+      {
+        "day": 16,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Today: one brave thing."
+      },
+      {
+        "day": 17,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Energy flows where focus goes."
+      },
+      {
+        "day": 18,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "முயற்சி திருவினையாக்கும் · effort brings fortune"
+      },
+      {
+        "day": 19,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Write goals in pen, plans in pencil."
+      },
+      {
+        "day": 20,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "You don't need a bigger stage, just a braver step."
+      },
+      {
+        "day": 21,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Slow progress is still progress."
+      },
+      {
+        "day": 22,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Protect your peace like it's the final reel."
+      }
+    ]
+  },
+  {
+    "monthIndex": 8,
+    "monthName": "August",
+    "header": "Week 34 23 Aug → 29 Aug",
+    "days": [
+      {
+        "day": 23,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "The comeback is always stronger than the setback."
+      },
+      {
+        "day": 24,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Wake up, show up, glow up."
+      },
+      {
+        "day": 25,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Learn something today no one can take away."
+      },
+      {
+        "day": 26,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Do it for the you who dreamed it."
+      },
+      {
+        "day": 27,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "கற்றது கைமண் அளவு, கல்லாதது உலகளவு · learnt: a handful · still to learn: the world"
+      },
+      {
+        "day": 28,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Your habits are directing your future."
+      },
+      {
+        "day": 29,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Be stubborn about goals, flexible about methods."
+      }
+    ]
+  },
+  {
+    "monthIndex": 8,
+    "monthName": "August",
+    "header": "Week 35 30 Aug → 5 Sep",
+    "days": [
+      {
+        "day": 30,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Silence the noise. Hear your own story."
+      },
+      {
+        "day": 31,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Every sunrise is a new take."
+      },
+      {
+        "day": 1,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Win the morning, win the day."
+      },
+      {
+        "day": 2,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Kindness never goes out of frame."
+      },
+      {
+        "day": 3,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Celebrate how far you've come."
+      },
+      {
+        "day": 4,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Do the hard thing first."
+      },
+      {
+        "day": 5,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "எண்ணம் போல் வாழ்வு · life follows your thoughts"
+      }
+    ]
+  },
+  {
+    "monthIndex": 9,
+    "monthName": "September",
+    "header": "Week 36 6 Sep → 12 Sep",
+    "days": [
+      {
+        "day": 6,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Dreams don't work unless you do."
+      },
+      {
+        "day": 7,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Be the reason someone smiles today."
+      },
+      {
+        "day": 8,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Breathe in courage, breathe out doubt."
+      },
+      {
+        "day": 9,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Keep your heart soft and your goals sharp."
+      },
+      {
+        "day": 10,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Nothing changes if nothing changes."
+      },
+      {
+        "day": 11,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Make room for joy in the schedule."
+      },
+      {
+        "day": 12,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Effort today, applause tomorrow."
+      }
+    ]
+  },
+  {
+    "monthIndex": 9,
+    "monthName": "September",
+    "header": "Week 37 13 Sep → 19 Sep",
+    "days": [
+      {
+        "day": 13,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Turn 'someday' into 'day one'."
+      },
+      {
+        "day": 14,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "காலம் பொன் போன்றது · time is gold"
+      },
+      {
+        "day": 15,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "You are allowed to take up space."
+      },
+      {
+        "day": 16,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Finish what you started."
+      },
+      {
+        "day": 17,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Stay curious. Stay hungry."
+      },
+      {
+        "day": 18,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "A clear desk, a clear mind."
+      },
+      {
+        "day": 19,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Be patient — great sequels take time."
+      }
+    ]
+  },
+  {
+    "monthIndex": 9,
+    "monthName": "September",
+    "header": "Week 38 20 Sep → 26 Sep",
+    "days": [
+      {
+        "day": 20,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "You are stronger than your excuses."
+      },
+      {
+        "day": 21,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Trust the process, love the progress."
+      },
+      {
+        "day": 22,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Laugh loudly. Work quietly."
+      },
+      {
+        "day": 23,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "ஒற்றுமையே பலம் · unity is strength"
+      },
+      {
+        "day": 24,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Choose progress over perfection."
+      },
+      {
+        "day": 25,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Gratitude turns ordinary days into classics."
+      },
+      {
+        "day": 26,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Say no to good so you can say yes to great."
+      }
+    ]
+  },
+  {
+    "monthIndex": 9,
+    "monthName": "September",
+    "header": "Week 39 27 Sep → 3 Oct",
+    "days": [
+      {
+        "day": 27,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Magic is shot outside the comfort zone."
+      },
+      {
+        "day": 28,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Your vibe sets the scene."
+      },
+      {
+        "day": 29,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Fall seven times, rise eight."
+      },
+      {
+        "day": 30,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Dream it. Plan it. Do it."
+      },
+      {
+        "day": 1,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Your time is now — not later."
+      },
+      {
+        "day": 2,
+        "dow": "Sat",
+        "holiday": "Gandhi Jayanti",
+        "quote": "தன் கையே தனக்கு உதவி · your own hands are your best help"
+      },
+      {
+        "day": 3,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Make your own sunshine."
+      }
+    ]
+  },
+  {
+    "monthIndex": 10,
+    "monthName": "October",
+    "header": "Week 40 4 Oct → 10 Oct",
+    "days": [
+      {
+        "day": 4,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "The best view comes after the hardest climb."
+      },
+      {
+        "day": 5,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Note to self: you are doing great."
+      },
+      {
+        "day": 6,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Habits are votes for who you want to be."
+      },
+      {
+        "day": 7,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Let your work do the talking."
+      },
+      {
+        "day": 8,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Be a little better than yesterday."
+      },
+      {
+        "day": 9,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Clear goals, calm mind, full heart."
+      },
+      {
+        "day": 10,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "The script changes; the hero adapts."
+      }
+    ]
+  },
+  {
+    "monthIndex": 10,
+    "monthName": "October",
+    "header": "Week 41 11 Oct → 17 Oct",
+    "days": [
+      {
+        "day": 11,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "அளவுக்கு மிஞ்சினால் அமிர்்தமும் நஞ்சு · too much of even nectar is poison"
+      },
+      {
+        "day": 12,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Read more, worry less."
+      },
+      {
+        "day": 13,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Take the shot — you miss every one you skip."
+      },
+      {
+        "day": 14,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Fuel your body like a star athlete."
+      },
+      {
+        "day": 15,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Make memories, not excuses."
+      },
+      {
+        "day": 16,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "One focused hour beats a distracted day."
+      },
+      {
+        "day": 17,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Be proud of the quiet effort."
+      }
+    ]
+  },
+  {
+    "monthIndex": 10,
+    "monthName": "October",
+    "header": "Week 42 18 Oct → 24 Oct",
+    "days": [
+      {
+        "day": 18,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "One decision away from a brand-new scene."
+      },
+      {
+        "day": 19,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Let go of what you can't edit."
+      },
+      {
+        "day": 20,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "நோயற்ற வாழ்வே குறைவற்ற செல்வம் · good health is the greatest wealth"
+      },
+      {
+        "day": 21,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Keep the promises you make to yourself."
+      },
+      {
+        "day": 22,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Every 'no' moves you closer to a 'yes'."
+      },
+      {
+        "day": 23,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Shine in your own frame."
+      },
+      {
+        "day": 24,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Big things have small beginnings."
+      }
+    ]
+  },
+  {
+    "monthIndex": 10,
+    "monthName": "October",
+    "header": "Week 43 25 Oct → 31 Oct",
+    "days": [
+      {
+        "day": 25,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Stay humble, work hard, be kind."
+      },
+      {
+        "day": 26,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Enjoy the scene you're in."
+      },
+      {
+        "day": 27,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Tomorrow is a fresh reel."
+      },
+      {
+        "day": 28,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Small steps still move the story forward."
+      },
+      {
+        "day": 29,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "பொறுமை கடலினும் பெரிிது · patience is bigger than the ocean"
+      },
+      {
+        "day": 30,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "You are the hero of this script — act like it."
+      },
+      {
+        "day": 31,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Discipline is the plot twist nobody expects."
+      }
+    ]
+  },
+  {
+    "monthIndex": 11,
+    "monthName": "November",
+    "header": "Week 44 1 Nov → 7 Nov",
+    "days": [
+      {
+        "day": 1,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Start before you feel ready."
+      },
+      {
+        "day": 2,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "One page a day writes a whole book."
+      },
+      {
+        "day": 3,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Be the main character, not a background extra."
+      },
+      {
+        "day": 4,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Done is better than perfect."
+      },
+      {
+        "day": 5,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Your future self is watching. Make them proud."
+      },
+      {
+        "day": 6,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Rest is part of the production schedule."
+      },
+      {
+        "day": 7,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "யாதும் ஊரே யாவரும் கேளிர்் · every town is home, everyone is family"
+      }
+    ]
+  },
+  {
+    "monthIndex": 11,
+    "monthName": "November",
+    "header": "Week 45 8 Nov → 14 Nov",
+    "days": [
+      {
+        "day": 8,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Drink water. Chase dreams. Repeat."
+      },
+      {
+        "day": 9,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Every expert was once a beginner on set."
+      },
+      {
+        "day": 10,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Focus on the next take, not the whole film."
+      },
+      {
+        "day": 11,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Make today worth a re-watch."
+      },
+      {
+        "day": 12,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Courage is just fear that kept walking."
+      },
+      {
+        "day": 13,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Your pace is fine. Keep going."
+      },
+      {
+        "day": 14,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Cut the scenes that don't serve your story."
+      }
+    ]
+  },
+  {
+    "monthIndex": 11,
+    "monthName": "November",
+    "header": "Week 46 15 Nov → 21 Nov",
+    "days": [
+      {
+        "day": 15,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Hard days make the best comeback scenes."
+      },
+      {
+        "day": 16,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "ஆழம் அறியாமல் காலை விடாதே · know the depth before you step in"
+      },
+      {
+        "day": 17,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Comparison steals your screen time."
+      },
+      {
+        "day": 18,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Big dreams, small to-do lists."
+      },
+      {
+        "day": 19,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "You've survived 100% of your worst days."
+      },
+      {
+        "day": 20,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Make it simple. Make it happen."
+      },
+      {
+        "day": 21,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Consistency is the real superpower."
+      }
+    ]
+  },
+  {
+    "monthIndex": 11,
+    "monthName": "November",
+    "header": "Week 47 22 Nov → 28 Nov",
+    "days": [
+      {
+        "day": 22,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Mistakes are just bloopers. Keep rolling."
+      },
+      {
+        "day": 23,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Be kind to yourself in the edit."
+      },
+      {
+        "day": 24,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Today: one brave thing."
+      },
+      {
+        "day": 25,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "சிறு துளி பெரு வெள்ளம் · small drops make a flood"
+      },
+      {
+        "day": 26,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Plant seeds. Be patient. Watch them bloom."
+      },
+      {
+        "day": 27,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Write goals in pen, plans in pencil."
+      },
+      {
+        "day": 28,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "You don't need a bigger stage, just a braver step."
+      }
+    ]
+  },
+  {
+    "monthIndex": 11,
+    "monthName": "November",
+    "header": "Week 48 29 Nov → 5 Dec",
+    "days": [
+      {
+        "day": 29,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Slow progress is still progress."
+      },
+      {
+        "day": 30,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Protect your peace like it's the final reel."
+      },
+      {
+        "day": 1,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "The comeback is always stronger than the setback."
+      },
+      {
+        "day": 2,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Wake up, show up, glow up."
+      },
+      {
+        "day": 3,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Learn something today no one can take away."
+      },
+      {
+        "day": 4,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "முயற்சி திருவினையாக்கும் · effort brings fortune"
+      },
+      {
+        "day": 5,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Less scrolling, more strolling."
+      }
+    ]
+  },
+  {
+    "monthIndex": 12,
+    "monthName": "December",
+    "header": "Week 49 6 Dec → 12 Dec",
+    "days": [
+      {
+        "day": 6,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Your habits are directing your future."
+      },
+      {
+        "day": 7,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Be stubborn about goals, flexible about methods."
+      },
+      {
+        "day": 8,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Silence the noise. Hear your own story."
+      },
+      {
+        "day": 9,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Every sunrise is a new take."
+      },
+      {
+        "day": 10,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Win the morning, win the day."
+      },
+      {
+        "day": 11,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Kindness never goes out of frame."
+      },
+      {
+        "day": 12,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Celebrate how far you've come."
+      }
+    ]
+  },
+  {
+    "monthIndex": 12,
+    "monthName": "December",
+    "header": "Week 50 13 Dec → 19 Dec",
+    "days": [
+      {
+        "day": 13,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "கற்றது கைமண் அளவு, கல்லாதது உலகளவு · learnt: a handful · still to learn: the world"
+      },
+      {
+        "day": 14,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Your only competition is yesterday's you."
+      },
+      {
+        "day": 15,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "Dreams don't work unless you do."
+      },
+      {
+        "day": 16,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Be the reason someone smiles today."
+      },
+      {
+        "day": 17,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "Breathe in courage, breathe out doubt."
+      },
+      {
+        "day": 18,
+        "dow": "Sat",
+        "holiday": "",
+        "quote": "Keep your heart soft and your goals sharp."
+      },
+      {
+        "day": 19,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Nothing changes if nothing changes."
+      }
+    ]
+  },
+  {
+    "monthIndex": 12,
+    "monthName": "December",
+    "header": "Week 51 20 Dec → 26 Dec",
+    "days": [
+      {
+        "day": 20,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "Make room for joy in the schedule."
+      },
+      {
+        "day": 21,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Effort today, applause tomorrow."
+      },
+      {
+        "day": 22,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "எண்ணம் போல் வாழ்வு · life follows your thoughts"
+      },
+      {
+        "day": 23,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Small habits, blockbuster results."
+      },
+      {
+        "day": 24,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "You are allowed to take up space."
+      },
+      {
+        "day": 25,
+        "dow": "Sat",
+        "holiday": "Christmas",
+        "quote": "Finish what you started."
+      },
+      {
+        "day": 26,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Stay curious. Stay hungry."
+      }
+    ]
+  },
+  {
+    "monthIndex": 12,
+    "monthName": "December",
+    "header": "Week 52 27 Dec → 2 Jan",
+    "days": [
+      {
+        "day": 27,
+        "dow": "Mon",
+        "holiday": "",
+        "quote": "A clear desk, a clear mind."
+      },
+      {
+        "day": 28,
+        "dow": "Tue",
+        "holiday": "",
+        "quote": "Be patient — great sequels take time."
+      },
+      {
+        "day": 29,
+        "dow": "Wed",
+        "holiday": "",
+        "quote": "You are stronger than your excuses."
+      },
+      {
+        "day": 30,
+        "dow": "Thu",
+        "holiday": "",
+        "quote": "Trust the process, love the progress."
+      },
+      {
+        "day": 31,
+        "dow": "Fri",
+        "holiday": "",
+        "quote": "காலம் பொன் போன்றது · time is gold"
+      },
+      {
+        "day": 1,
+        "dow": "Sat",
+        "holiday": "New Year",
+        "quote": "Small steps still move the story forward."
+      },
+      {
+        "day": 2,
+        "dow": "Sun",
+        "holiday": "",
+        "quote": "Today's scene doesn't need to be perfect. Just shoot it."
+      }
+    ]
+  }
+]

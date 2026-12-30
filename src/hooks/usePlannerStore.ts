@@ -16,6 +16,30 @@ function storageKeyForUser(userId: string | null): string {
   return userId ? `${GUEST_STORAGE_KEY}::user::${userId}` : GUEST_STORAGE_KEY;
 }
 
+function pendingSyncKeyForUser(userId: string): string {
+  return `${GUEST_STORAGE_KEY}::pending::${userId}`;
+}
+
+function hasPendingSync(userId: string): boolean {
+  try {
+    return localStorage.getItem(pendingSyncKeyForUser(userId)) === '1';
+  } catch {
+    return false;
+  }
+}
+
+function setPendingSync(userId: string, pending: boolean) {
+  try {
+    if (pending) {
+      localStorage.setItem(pendingSyncKeyForUser(userId), '1');
+    } else {
+      localStorage.removeItem(pendingSyncKeyForUser(userId));
+    }
+  } catch {
+    // ignore storage quota errors
+  }
+}
+
 export function createEmptyDay(): DayEntry {
   return {
     todos: Array.from({ length: 5 }, (_, i) => ({
@@ -218,15 +242,111 @@ export function hasLocalGuestData(): boolean {
 export function usePlannerStore(userId: string | null, displayName?: string) {
   const activeKey = storageKeyForUser(userId);
   const [state, setState] = useState<PlannerState>(() => loadStateForKey(activeKey));
-  const [saveNotice, setSaveNotice] = useState<'idle' | 'saving' | 'saved' | 'error'>('idle');
+  const [saveNotice, setSaveNotice] = useState<'idle' | 'saving' | 'saved' | 'offline' | 'error'>('idle');
   const [cloudLoading, setCloudLoading] = useState(false);
   const skipNextSaveRef = useRef(true);
+  const cloudVerifiedRef = useRef(false);
   const loadedUserRef = useRef<string | null | undefined>(undefined);
+  const latestStateRef = useRef<PlannerState>(state);
+  latestStateRef.current = state;
+
+  const pushStateToCloud = useCallback(async (uid: string, nextState: PlannerState): Promise<boolean> => {
+    if (!supabase) return false;
+    if (typeof navigator !== 'undefined' && !navigator.onLine) {
+      setPendingSync(uid, true);
+      if (loadedUserRef.current === uid) setSaveNotice('offline');
+      return false;
+    }
+    try {
+      const { error } = await supabase.from('cinema_planner_states').upsert({
+        user_id: uid,
+        state: nextState,
+        updated_at: new Date().toISOString(),
+      });
+      if (error) throw error;
+      setPendingSync(uid, false);
+      if (loadedUserRef.current === uid) setSaveNotice('saved');
+      return true;
+    } catch {
+      setPendingSync(uid, true);
+      if (loadedUserRef.current === uid) {
+        setSaveNotice(typeof navigator !== 'undefined' && !navigator.onLine ? 'offline' : 'error');
+      }
+      return false;
+    }
+  }, []);
+
+  const loadFromCloud = useCallback(
+    async (uid: string, name?: string) => {
+      if (!supabase) return;
+      const userCacheKey = storageKeyForUser(uid);
+      const isPending = hasPendingSync(uid);
+
+      try {
+        // If this device has queued offline edits for this exact account, flush them first
+        if (isPending) {
+          const queuedLocal = loadStateForKey(userCacheKey);
+          const flushed = await pushStateToCloud(uid, queuedLocal);
+          if (flushed) {
+            cloudVerifiedRef.current = true;
+            return;
+          }
+        }
+
+        const { data, error } = await supabase
+          .from('cinema_planner_states')
+          .select('state')
+          .eq('user_id', uid)
+          .maybeSingle();
+
+        if (loadedUserRef.current !== uid) return;
+        if (error) throw error;
+
+        if (data?.state) {
+          // Existing cloud data found: ALWAYS load automatically, never overwrite with blank
+          const cloudState = mergeWithInitial(data.state as Partial<PlannerState>);
+          skipNextSaveRef.current = true;
+          cloudVerifiedRef.current = true;
+          setState(cloudState);
+          try {
+            localStorage.setItem(userCacheKey, JSON.stringify(cloudState));
+          } catch {
+            // ignore quota errors
+          }
+          setPendingSync(uid, false);
+          setSaveNotice('saved');
+        } else {
+          // Brand new account with zero cloud row: initialize fresh private planner
+          const fresh = createInitialState();
+          if (name?.trim()) {
+            fresh.cover.directorName = name.trim();
+          }
+          skipNextSaveRef.current = true;
+          setState(fresh);
+          const created = await pushStateToCloud(uid, fresh);
+          if (created) {
+            cloudVerifiedRef.current = true;
+            try {
+              localStorage.setItem(userCacheKey, JSON.stringify(fresh));
+            } catch {
+              // ignore
+            }
+          }
+        }
+      } catch {
+        if (loadedUserRef.current === uid) {
+          setSaveNotice(typeof navigator !== 'undefined' && !navigator.onLine ? 'offline' : 'error');
+        }
+      }
+    },
+    [pushStateToCloud]
+  );
 
   // Switch active user cleanly — load ONLY that user's private state from Supabase RLS
   useEffect(() => {
     let cancelled = false;
     skipNextSaveRef.current = true;
+    cloudVerifiedRef.current = false;
     loadedUserRef.current = userId;
 
     if (!userId || !supabase) {
@@ -242,57 +362,51 @@ export function usePlannerStore(userId: string | null, displayName?: string) {
     setCloudLoading(true);
     setSaveNotice('saving');
 
-    (async () => {
-      try {
-        const { data, error } = await supabase
-          .from('cinema_planner_states')
-          .select('state')
-          .eq('user_id', userId)
-          .maybeSingle();
-
-        if (cancelled) return;
-        if (error) throw error;
-
-        if (data?.state) {
-          const cloudState = mergeWithInitial(data.state as Partial<PlannerState>);
-          skipNextSaveRef.current = true;
-          setState(cloudState);
-          try {
-            localStorage.setItem(userCacheKey, JSON.stringify(cloudState));
-          } catch {
-            // ignore quota errors
-          }
-          setSaveNotice('saved');
-        } else {
-          // Brand new account: initialize empty private planner (never leak guest/other user data)
-          const fresh = createInitialState();
-          if (displayName?.trim()) {
-            fresh.cover.directorName = displayName.trim();
-          }
-          skipNextSaveRef.current = true;
-          setState(fresh);
-          await supabase.from('cinema_planner_states').upsert({
-            user_id: userId,
-            state: fresh,
-            updated_at: new Date().toISOString(),
-          });
-          setSaveNotice('saved');
-        }
-      } catch {
-        if (!cancelled) {
-          setSaveNotice('error');
-        }
-      } finally {
-        if (!cancelled) {
-          setCloudLoading(false);
-        }
+    loadFromCloud(userId, displayName).finally(() => {
+      if (!cancelled) {
+        setCloudLoading(false);
       }
-    })();
+    });
 
     return () => {
       cancelled = true;
     };
-  }, [userId, displayName]);
+  }, [userId, displayName, loadFromCloud]);
+
+  // Automatically flush queued offline edits when internet returns, and refresh on tab focus
+  useEffect(() => {
+    if (!userId || !supabase) return;
+
+    const handleOnline = () => {
+      if (hasPendingSync(userId)) {
+        setSaveNotice('saving');
+        pushStateToCloud(userId, latestStateRef.current).then((ok) => {
+          if (ok) cloudVerifiedRef.current = true;
+        });
+      } else if (!cloudVerifiedRef.current) {
+        loadFromCloud(userId, displayName);
+      }
+    };
+
+    const handleVisibilityChange = () => {
+      if (document.visibilityState === 'hidden') {
+        if (hasPendingSync(userId) && typeof navigator !== 'undefined' && navigator.onLine) {
+          pushStateToCloud(userId, latestStateRef.current);
+        }
+      } else if (document.visibilityState === 'visible') {
+        if (!hasPendingSync(userId)) {
+          loadFromCloud(userId, displayName);
+        }
+      }
+    };
+
+    window.addEventListener('online', handleOnline);
+    document.addEventListener('visibilitychange', handleVisibilityChange);
+    return () => {
+      window.removeEventListener('online', handleOnline);
+      document.removeEventListener('visibilitychange', handleVisibilityChange);
+    };
+  }, [userId, displayName, pushStateToCloud, loadFromCloud]);
 
   // Debounced auto-save to scoped LocalStorage cache + Supabase RLS cloud table
   useEffect(() => {
@@ -314,16 +428,22 @@ export function usePlannerStore(userId: string | null, displayName?: string) {
       }
 
       if (currentUser && supabase) {
-        try {
-          const { error } = await supabase.from('cinema_planner_states').upsert({
-            user_id: currentUser,
-            state,
-            updated_at: new Date().toISOString(),
-          });
-          if (error) throw error;
-          if (loadedUserRef.current === currentUser) setSaveNotice('saved');
-        } catch {
-          if (loadedUserRef.current === currentUser) setSaveNotice('error');
+        // Mark pending before network request so disconnects never lose data
+        setPendingSync(currentUser, true);
+        if (!cloudVerifiedRef.current && !(typeof navigator !== 'undefined' && !navigator.onLine)) {
+          // Avoid overwriting existing cloud data if initial load never succeeded
+          const { data } = await supabase
+            .from('cinema_planner_states')
+            .select('user_id')
+            .eq('user_id', currentUser)
+            .maybeSingle();
+          if (data) {
+            cloudVerifiedRef.current = true;
+          }
+        }
+        const ok = await pushStateToCloud(currentUser, state);
+        if (ok) {
+          cloudVerifiedRef.current = true;
         }
       } else {
         setSaveNotice('saved');
@@ -331,7 +451,7 @@ export function usePlannerStore(userId: string | null, displayName?: string) {
     }, 350);
 
     return () => window.clearTimeout(timeout);
-  }, [state, userId, cloudLoading]);
+  }, [state, userId, cloudLoading, pushStateToCloud]);
 
   const updateMonth = useCallback(
     (monthIndex: number, updater: (prev: MonthDataState) => MonthDataState) => {

@@ -26,7 +26,7 @@ import {
 } from 'lucide-react';
 import { AuthModal, type AuthMode } from './components/AuthModal';
 import { MONTHS } from './data/months';
-import { hasLocalGuestData, usePlannerStore } from './hooks/usePlannerStore';
+import { usePlannerStore } from './hooks/usePlannerStore';
 import { isSupabaseConfigured, supabase } from './lib/supabase';
 import type { MonthTab, PlannerRoute } from './types';
 import { BigGoalsView } from './views/BigGoalsView';
@@ -61,7 +61,6 @@ export default function App() {
   const [user, setUser] = useState<User | null>(null);
   const [authModalMode, setAuthModalMode] = useState<AuthMode | null>(null);
   const [authNotice, setAuthNotice] = useState<string | null>(null);
-  const [showImportLocal, setShowImportLocal] = useState(false);
 
   useEffect(() => {
     if (!supabase) return;
@@ -74,12 +73,6 @@ export default function App() {
       setUser(session?.user ?? null);
       if (event === 'PASSWORD_RECOVERY') {
         setAuthModalMode('reset');
-      }
-      if (event === 'SIGNED_IN' && session?.user && hasLocalGuestData()) {
-        setShowImportLocal(true);
-      }
-      if (event === 'SIGNED_OUT') {
-        setShowImportLocal(false);
       }
     });
     return () => subscription.unsubscribe();
@@ -100,7 +93,6 @@ export default function App() {
     carryForwardDailyTasks,
     exportBackup,
     importBackup,
-    importLocalGuestData,
     resetAll,
     saveNotice,
     cloudLoading,
@@ -293,11 +285,13 @@ export default function App() {
 
         <div className="mb-2 flex items-center justify-between px-1 font-ui text-[11px] text-ink-muted">
           <span>{user ? 'Cloud Sync' : 'LocalStorage'}</span>
-          <span className={saveNotice === 'error' ? 'text-coral' : 'text-forest'}>
+          <span className={saveNotice === 'error' || saveNotice === 'offline' ? 'text-coral' : 'text-forest'}>
             {cloudLoading
               ? 'Loading…'
+              : saveNotice === 'offline'
+              ? 'Offline · queued'
               : saveNotice === 'error'
-              ? 'Sync issue'
+              ? 'Save failed'
               : saveNotice === 'saving'
               ? 'Saving…'
               : saveNotice === 'saved'
@@ -404,8 +398,20 @@ export default function App() {
           <span className="font-display text-sm text-ink">
             {activeMonthMeta ? activeMonthMeta.name : 'Cinema Planner 2027'}
           </span>
-          <span className="font-ui text-[11px] font-medium text-forest">
-            {saveNotice === 'error' ? 'Full' : 'Saved ✓'}
+          <span
+            className={`font-ui text-[11px] font-medium ${
+              saveNotice === 'error' || saveNotice === 'offline' ? 'text-coral' : 'text-forest'
+            }`}
+          >
+            {cloudLoading
+              ? 'Loading…'
+              : saveNotice === 'offline'
+              ? 'Offline'
+              : saveNotice === 'error'
+              ? 'Save failed'
+              : saveNotice === 'saving'
+              ? 'Saving…'
+              : 'Saved ✓'}
           </span>
         </div>
 
@@ -446,34 +452,6 @@ export default function App() {
               <button type="button" onClick={() => setAuthNotice(null)} aria-label="Dismiss notice">
                 <X className="h-4 w-4" />
               </button>
-            </div>
-          )}
-
-          {showImportLocal && user && (
-            <div className="no-print scrap-card-soft mb-4 flex flex-wrap items-center justify-between gap-3 bg-butter px-4 py-2.5">
-              <span className="font-hand text-sm text-ink">
-                Existing planner data was found on this browser. Import it into your private cloud account?
-              </span>
-              <div className="flex items-center gap-2">
-                <button
-                  type="button"
-                  onClick={() => {
-                    importLocalGuestData();
-                    setShowImportLocal(false);
-                    showAuthToast('Imported your local planner into your private cloud account!');
-                  }}
-                  className="rounded-lg border border-ink bg-sage px-3 py-1 font-ui text-xs font-semibold text-ink hover:bg-white"
-                >
-                  Import to my account
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setShowImportLocal(false)}
-                  className="rounded-lg border border-ink/30 bg-white px-2.5 py-1 font-ui text-xs text-ink-muted hover:text-ink"
-                >
-                  Keep fresh
-                </button>
-              </div>
             </div>
           )}
 

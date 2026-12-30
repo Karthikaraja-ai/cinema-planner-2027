@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import type { User } from '@supabase/supabase-js';
 import {
   BookOpen,
@@ -6,7 +6,6 @@ import {
   CalendarDays,
   CheckCircle2,
   Clapperboard,
-  Download,
   Film,
   Heart,
   Image,
@@ -16,11 +15,9 @@ import {
   LogOut,
   Menu,
   NotebookPen,
-  Printer,
   RotateCcw,
   Sparkles,
   Target,
-  Upload,
   UserCircle2,
   X,
 } from 'lucide-react';
@@ -91,8 +88,6 @@ export default function App() {
     updateWeekWrap,
     updateDailyTodoDay,
     carryForwardDailyTasks,
-    exportBackup,
-    importBackup,
     resetAll,
     saveNotice,
     cloudLoading,
@@ -119,7 +114,6 @@ export default function App() {
     setDailyTodoDate(target);
     navigate({ view: 'dailyTodo', date: target });
   };
-  const fileInputRef = useRef<HTMLInputElement | null>(null);
 
   const navigate = (next: PlannerRoute) => {
     setRoute(next);
@@ -299,54 +293,14 @@ export default function App() {
               : 'Ready'}
           </span>
         </div>
-        <div className="grid grid-cols-3 gap-1.5">
-          <button
-            type="button"
-            title="Export JSON backup"
-            onClick={exportBackup}
-            className="flex flex-col items-center gap-0.5 rounded-lg border border-ink/25 bg-white py-1.5 font-ui text-[10px] text-ink hover:bg-butter/50"
-          >
-            <Download className="h-3.5 w-3.5" />
-            Export
-          </button>
-          <button
-            type="button"
-            title="Import JSON backup"
-            onClick={() => fileInputRef.current?.click()}
-            className="flex flex-col items-center gap-0.5 rounded-lg border border-ink/25 bg-white py-1.5 font-ui text-[10px] text-ink hover:bg-sky-soft"
-          >
-            <Upload className="h-3.5 w-3.5" />
-            Import
-          </button>
-          <button
-            type="button"
-            title="Print current page"
-            onClick={() => window.print()}
-            className="flex flex-col items-center gap-0.5 rounded-lg border border-ink/25 bg-white py-1.5 font-ui text-[10px] text-ink hover:bg-sage"
-          >
-            <Printer className="h-3.5 w-3.5" />
-            Print
-          </button>
-        </div>
         <button
           type="button"
           onClick={handleReset}
-          className="mt-2 flex w-full items-center justify-center gap-1 rounded-lg py-1 font-ui text-[10px] text-ink-muted hover:bg-pink/30 hover:text-ink"
+          className="mt-1 flex w-full items-center justify-center gap-1 rounded-lg py-1 font-ui text-[10px] text-ink-muted hover:bg-pink/30 hover:text-ink"
         >
           <RotateCcw className="h-3 w-3" />
           Reset planner
         </button>
-        <input
-          ref={fileInputRef}
-          type="file"
-          accept="application/json"
-          className="sr-only"
-          onChange={(e) => {
-            const file = e.target.files?.[0];
-            if (file) importBackup(file);
-            e.target.value = '';
-          }}
-        />
       </div>
     </div>
   );

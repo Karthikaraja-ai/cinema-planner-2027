@@ -89,8 +89,6 @@ export default function App() {
     updateDailyTodoDay,
     carryForwardDailyTasks,
     resetAll,
-    saveNotice,
-    cloudLoading,
   } = usePlannerStore(user?.id ?? null, userDisplayName);
 
   const showAuthToast = (msg: string) => {
@@ -277,22 +275,6 @@ export default function App() {
           </div>
         )}
 
-        <div className="mb-2 flex items-center justify-between px-1 font-ui text-[11px] text-ink-muted">
-          <span>{user ? 'Cloud Sync' : 'LocalStorage'}</span>
-          <span className={saveNotice === 'error' || saveNotice === 'offline' ? 'text-coral' : 'text-forest'}>
-            {cloudLoading
-              ? 'Loading…'
-              : saveNotice === 'offline'
-              ? 'Offline · queued'
-              : saveNotice === 'error'
-              ? 'Save failed'
-              : saveNotice === 'saving'
-              ? 'Saving…'
-              : saveNotice === 'saved'
-              ? 'Saved ✓'
-              : 'Ready'}
-          </span>
-        </div>
         <button
           type="button"
           onClick={handleReset}
@@ -352,21 +334,7 @@ export default function App() {
           <span className="font-display text-sm text-ink">
             {activeMonthMeta ? activeMonthMeta.name : 'Cinema Planner 2027'}
           </span>
-          <span
-            className={`font-ui text-[11px] font-medium ${
-              saveNotice === 'error' || saveNotice === 'offline' ? 'text-coral' : 'text-forest'
-            }`}
-          >
-            {cloudLoading
-              ? 'Loading…'
-              : saveNotice === 'offline'
-              ? 'Offline'
-              : saveNotice === 'error'
-              ? 'Save failed'
-              : saveNotice === 'saving'
-              ? 'Saving…'
-              : 'Saved ✓'}
-          </span>
+          <div className="w-12" aria-hidden="true" />
         </div>
 
         {/* Month Sub-Tab Bar */}
